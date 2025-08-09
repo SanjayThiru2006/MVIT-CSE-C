@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Margarine&family=Playwrite+AU+QLD:wght@100..400&family=Satisfy&display=swap');
+*{
+    margin:0;
+    padding:0;
+}
+a {
+    text-decoration: none;
+}
+img{
+    width:100%;
+    display: block;
+}
+:root{
+    --ff1 :  "Satisfy", cursive;
+    --ff2 :  "Libertinus Sans", sans-serif;
+    --ff3 :  "Playwrite AU QLD", cursive;
+    --ff4 :  "Margarine", sans-serif;
+    --ff5 :  "Roboto" , sans-serif;
+
+    --c1 : #C4DFDF;
+    --c2 : #D2E9E9;
+    --c3 : #E3F4F4;
+    --c4 : #F8F6F4;
+}
+body{
+    font-family: var(--ff2);
+}
+
+.nav-btn svg{
+    position: fixed;
+    top:5%;
+    left:3%;
+    cursor: pointer;
+    height:40px;
+    width:40px;
+}
+.navbar-header {
+    position: relative;
+}
+#nav-check{
+    display: none;
+}
+#nav-check:checked ~ .navbar{
+    transform: translateX(0%);
+    transition: .4s;
+}
+.navbar{
+    position: fixed;
+    height: 100%;
+    width : 100%;
+    background-color: var(--c3);
+    transform: translateX(-100%);
+    transition: .4s;
+}
+.navbar-header h1{
+    padding: 1rem;
+    text-align: center;
+    font-weight: 700;
+}
+.navbar-header img{
+    width:100px;
+    margin: 0 auto;
+    border-radius: 50%;
+    padding-top: 1rem;
+}
+.navbar-close{
+    position: absolute;
+    top:10px;
+    right:10px;
+}
+.navbar-close svg{
+    height:40px;
+    width:40px;
+    fill: black;
+    cursor: pointer;
+}
+.nav-items{
+    list-style-type: none;
+}
+.nav-link{
+    display: block;
+    padding:.75rem 1.3rem;
+    font-size: 1.3rem;
+    letter-spacing: .1rem;
+    color:black;
+    font-weight: 600;
+    transition: .4s;
+}
+.nav-link:hover , .here{
+    background-color: var(--c1);
+    border-left:10px solid orange;
+    transition: .4s;
+    font-weight: 800;
+}
+.here{
+    border-left:10px solid orangered;
+}
+
+@media screen and (min-width : 768px){
+    .navbar{
+        max-width: 300px;
+    }
+}
+
+
+:root {
+    --primary-color: #4CAF50;
+    --secondary-color: #2E7D32;
+    --text-color: #333;
+    --light-text: #666;
+    --bg-color: #f4f6f8;
+    --card-bg: #fff;
+    --shadow: 0 4px 12px rgba(0,0,0,0.08);
+    --radius: 12px;
+    --max-width: 1100px;
+    --transition: all 0.3s ease-in-out;
+}
+
+/* ---------------------------------------------------
+   BASE STYLES
+--------------------------------------------------- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ---------------------------------------------------
+   HERO SECTION
+--------------------------------------------------- */
+.hero {
+    position: relative;
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                url('https://images.unsplash.com/photo-1584697964154-7a1d9c5fa5f7?auto=format&fit=crop&w=1400&q=60') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    z-index: -4;
+}
+
+.hero h1 {
+    font-size: 2.8em;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* ---------------------------------------------------
+   CONTAINER
+--------------------------------------------------- */
+.container {
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 40px 20px;
+    z-index: -4;
+}
+
+/* ---------------------------------------------------
+   INTRO SECTION
+--------------------------------------------------- */
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.intro h2 {
+    font-size: 2em;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.intro p {
+    font-size: 1.1em;
+    color: var(--light-text);
+    max-width: 800px;
+    margin: auto;
+}
+
+/* ---------------------------------------------------
+   FEATURE GRID
+--------------------------------------------------- */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.feature-card {
+    background-color: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+    z-index: -4;
+}
+
+.feature-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(76,175,80,0.1);
+    transition: var(--transition);
+    z-index: 0;
+}
+
+.feature-card:hover::before {
+    left: 0;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    z-index: 1;
+    position: relative;
+    left:50%;
+    transform: translateX(-50%);
+}
+
+.feature-card h3 {
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+.feature-card p {
+    color: var(--light-text);
+    font-size: 0.95em;
+    line-height: 1.4em;
+    position: relative;
+    z-index: 1;
+}
+
+/* ---------------------------------------------------
+   RESPONSIVE
+--------------------------------------------------- */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2em;
+    }
+    .hero p {
+        font-size: 1em;
+    }
+}

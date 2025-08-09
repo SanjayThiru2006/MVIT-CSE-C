@@ -1,0 +1,25 @@
+.container{
+    position: absolute;
+    left:9%;
+    top:10%;
+    width:90%;
+}
+.title{
+    text-align: center;
+    padding: 1rem;
+}
+.pro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pro svg{
+    height: 100px;
+    width:100px;
+}
+.details{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}

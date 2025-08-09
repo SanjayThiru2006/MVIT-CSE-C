@@ -1,0 +1,29 @@
+.syl{
+    display: grid; /* activates grid layout */
+    grid-template-columns: 1fr; /* 3 columns with fixed width */
+}
+.syl img{
+    display: flex; /* optional: center content */
+    justify-content: center;
+    align-items: center;
+}
+.syl h2{
+    padding-bottom : 1rem;
+    padding-left : 1rem;
+}
+.container{
+    position: absolute;
+    left:8%;
+    z-index: -4;
+    color: grey;
+}
+.container h1{
+    padding: 2rem;
+}
+
+@media screen and (min-width : 768px) {
+    .syl{
+    display: grid; /* activates grid layout */
+    grid-template-columns: 1fr 1fr;
+    }
+}
